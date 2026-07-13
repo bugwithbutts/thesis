@@ -1,2 +1,2 @@
-# thesis
-files for my thesis
+# Thesis
+Files for my thesis. More information in "thesis.pdf" and "slides.pdf".
